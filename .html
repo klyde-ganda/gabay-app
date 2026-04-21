@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G.A.B.A.Y App</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+    font-size: 18px;
+}
+
+/* NAV */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #1b5e20;
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+#home {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    animation: bgChange 10s infinite;
+}
+
+@keyframes bgChange {
+    0% { background-image: url(bg1.jpg); }
+    50% { background-image: url(bg2.jpg); }
+    100% { background-image: url(bg3.jpg); }
+}
+
+#home::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+}
+
+.hero-content p {
+    font-size: 24px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 120px 12%;
+}
+
+.content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    font-size: 38px;
+    color: #2e7d32;
+}
+
+.subtitle {
+    font-size: 20px;
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+/* FLEX */
+.flex {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.text, .image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* GREEN BLOCK */
+.alt-green {
+    background: linear-gradient(135deg, #062f26, #0b3d2e);
+    color: white;
+    padding: 120px 12%;
+    margin: 80px 40px;
+    border-radius: 40px;
+}
+
+.alt-green h2 {
+    color: white;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 14px;
+}
+
+.alt-green table {
+    background: white;
+    color: black;
+}
+
+/* SCROLL */
+.fade-up {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: 0.7s;
+}
+
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#intro">Intro</a>
+<a href="#purpose">Purpose</a>
+<a href="#description">Description</a>
+<a href="#support">Support</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+    <div class="hero-content">
+        <h1>G.A.B.A.Y App</h1>
+        <p>Smarter farming. Safer fishing. Better living.</p>
+    </div>
+</section>
+
+<!-- INTRO -->
+<section id="intro" class="section fade-up">
+<div class="content flex">
+<div class="text">
+<h2>Introduction</h2>
+<p>Farmers and fisherfolk play a vital role in sustaining communities in the Philippines, yet they continue to face challenges such as unpredictable weather, unstable market prices, and limited access to reliable information.</p>
+<p>G.A.B.A.Y App addresses these issues by providing real-time updates, practical guidance, and accessible digital tools, helping users make informed decisions, reduce risks, and improve their livelihoods.</p>
+<p><b>Vision:</b> To empower farmers and fisherfolk through accessible technology for a more productive, secure, and sustainable future.</p>
+<p><b>Mission:</b> The G.A.B.A.Y App aims to provide timely and reliable information through a user-friendly platform. It connects communities with modern agricultural and fishing practices while promoting informed decision-making, collaboration, and long-term sustainability.</p>
+<div class="image">
+<img src="bg4.jpg">
+</div>
+</div>
+</section>
+
+<!-- PURPOSE -->
+<section id="purpose" class="alt-green fade-up">
+<div class="content flex reverse">
+<div class="text">
+<h2>Purpose</h2>
+<p class="subtitle">A smarter way to improve productivity</p>
+<p>The purpose of the G.A.B.A.Y App is to bridge the digital gap in agriculture and fisheries by offering a single platform for real-time weather updates, market prices, and modern techniques.
+
+Through this, farmers and fisherfolk can improve productivity, reduce risks, and strengthen their livelihoods while contributing to food security.</p>
+</div>
+<div class="image">
+<img src="bg5.jpg">
+</div>
+</div>
+</section>
+
+<!-- DESCRIPTION -->
+<section id="description" class="section fade-up">
+<div class="content flex">
+<div class="text">
+<h2>Description</h2>
+<p class="subtitle">Features designed for everyday use</p>
+<p>The G.A.B.A.Y App is a mobile application designed to support farmers and fisherfolk through real-time weather forecasts, market price monitoring, and disaster alerts.
+
+It also provides easy-to-understand guides on modern techniques and is designed to be user-friendly and offline-capable, ensuring accessibility anytime and anywhere.</p>
+</div>
+<div class="image">
+<img src="bg6.jpg">
+</div>
+</div>
+</section>
+
+<!-- SUPPORT -->
+<section id="support" class="alt-green fade-up">
+<div class="content flex reverse">
+<div class="text">
+<h2>Project Budget</h2>
+<p>The development of this application requires financial and material support to ensure proper design, implementation, and maintenance. The budget covers essential components needed to deliver a reliable and sustainable digital solution for farmers and fisherfolk.</p>
+
+<table> <tr> <th>Item</th> <th>Estimated Price</th> </tr> <tr><td>UI/UX Design</td><td>₱10,000 - ₱20,000</td></tr> <tr><td>Mobile App Development</td><td>₱40,000 - ₱80,000</td></tr> <tr><td>API Integration</td><td>₱10,000 - ₱20,000</td></tr> <tr><td>Testing and Debugging</td><td>₱5,000 - ₱10,000</td></tr> <tr><td>Deployment and Setup</td><td>₱2,000 - ₱5,000</td></tr> <tr><td>Maintenance and Updates</td><td>₱5,000 - ₱10,000</td></tr> <tr><th>Total</th><th>₱72,000 - ₱145,000</th></tr> </table>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section fade-up">
+<div class="content">
+<h2>Contact</h2>
+<p class="subtitle">Reach our team</p>
+
+<p><b>Klyde Casinillo</b><br>📞 09054909034<br>📧 kscasinillo6467val@student.fatima.edu.ph</p>
+<p><b>Wena Dela Torre</b><br>📞 09123011047<br>📧 rddestura9349val@student.fatima.edu.ph</p>
+
+<p><b>Members:</b><br>
+Juliana Apeña, Martin Calinog, Dustin Cruz, Erish Francisco, Kurt Gomez, Luis Lasquite, Maricon Pascua</p>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 G.A.B.A.Y App</p>
+</footer>
+
+<script>
+const elements = document.querySelectorAll('.fade-up');
+function revealOnScroll(){
+const trigger = window.innerHeight * 0.85;
+elements.forEach(el=>{
+if(el.getBoundingClientRect().top < trigger){
+el.classList.add('show');
+}
+});
+}
+window.addEventListener('scroll', revealOnScroll);
+revealOnScroll();
+</script>
+
+</body>
+</html>
